@@ -5,7 +5,7 @@ export const LINKS = {
   privacy: `${SITE}/privacy.html`,
   terms: `${SITE}/terms.html`,
   support: `${SITE}/support.html`,
-  impressum: `${SITE}/impressum.html`,
+  impressum: `${SITE}/privacy.html#contact`,
 } as const;
 
 export const SUPPORT_EMAIL = 'mahdi.cheraghali+purrtate@gmail.com';

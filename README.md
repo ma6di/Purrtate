@@ -61,7 +61,7 @@ lib/            rotation logic, toy advice, presets, input sanitizing, reminders
 store/          Zustand store with persistence and migrations
 plugins/        Expo config plugin (iOS UIScene lifecycle)
 __tests__/      unit tests for rotation, advice, sanitizing and the store
-docs/           privacy, terms, support and impressum (GitHub Pages)
+docs/           privacy, terms and support (GitHub Pages)
 appstore/       scripts that generate the App Store screenshots and artwork
 ```
 
